@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Сцени польської мови</title>
+</head>
+<body>
+
+<h1>🛒 В магазині</h1>
+
+<p>
+Ти в Lidl і не можеш знайти сіль.  
+Поряд працівник супермаркету.  
+Як ти запитаєш?
+</p>
+
+<button onclick="check(1)">Gdzie jest sól?</button><br><br>
+<button onclick="check(0)">Sól jest gdzie?</button><br><br>
+<button onclick="check(0)">Proszę sól.</button>
+
+<p id="result"></p>
+
+<script>
+function check(correct) {
+  const r = document.getElementById("result");
+  if (correct) {
+    r.innerText = "✔ Так, так реально кажуть.";
+  } else {
+    r.innerText = "🙂 Не зовсім. Краще: Gdzie jest sól?";
+  }
+}
+</script>
+
+</body>
+</html>
